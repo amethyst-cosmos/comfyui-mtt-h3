@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="#autodl-开机教程">AutoDL 开机教程</a> ·
   <a href="#无限画布与长剧续跑">无限画布与长剧续跑</a> ·
   <a href="#h3-image-生图与有声镜头">H3 Image 生图</a> ·
   <a href="#安装与运行">安装与运行</a> ·
@@ -20,6 +21,12 @@
 
 > [!NOTE]
 > 克隆仓库主分支可使用开机诊断、S4000 原生生图和 910C 自动分阶段工作流。运行需有匹配设备的推理环境和模型权重。
+
+## AutoDL 开机教程
+
+第一次使用 AutoDL.Art 的 S4000 社区镜像，可以从 **v1 → AutoDL 创建实例**进入。选择单张 S4000 并准备 100 GB 数据盘，镜像初始化后切到无卡模式下载权重。校验完成后再切回单卡，启动 ComfyUI、试跑镜头、下载结果并关机。 [完整开机图解](docs/autodl-s4000-quickstart.md) · [AutoDL.Art 社区镜像](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench)
+
+[下载《雪落之前 · 十秒视频》](docs/assets/autodl-s4000/snow-before-fall.mp4)。这段示例使用单张 S4000 生成，三镜、竖幅 448×800、24 fps，保留 H3 原生对白。
 
 ## H3 Image 生图与有声镜头
 
