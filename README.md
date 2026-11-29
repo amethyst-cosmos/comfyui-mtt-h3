@@ -24,7 +24,7 @@
 
 ## AutoDL 开机教程
 
-第一次使用 AutoDL.Art 的 S4000 社区镜像，可以从 **v1 → AutoDL 创建实例**进入。选择单张 S4000 并准备 100 GB 数据盘，镜像初始化后切到无卡模式下载权重。校验完成后再切回单卡，启动 ComfyUI、试跑镜头、下载结果并关机。 [完整开机图解](docs/autodl-s4000-quickstart.md) · [AutoDL.Art 社区镜像](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench)
+第一次使用 AutoDL.Art 的 S4000 社区镜像，可以从 **v1 → AutoDL 创建实例**进入。选择单张 S4000 并准备 100 GB 数据盘，镜像初始化后切到无卡模式下载权重。校验完成后再切回单卡，启动 ComfyUI、试跑镜头、下载结果并关机。 [完整开机图解](docs/autodl-s4000-quickstart.md) · [复跑竖版镜头](docs/autodl-s4000-quickstart.md#已有模型时复跑竖版镜头) · [AutoDL.Art 社区镜像](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench)
 
 [下载《雪落之前 · 十秒视频》](docs/assets/autodl-s4000/snow-before-fall.mp4)。这段示例使用单张 S4000 生成，三镜、竖幅 448×800、24 fps，保留 H3 原生对白。
 
