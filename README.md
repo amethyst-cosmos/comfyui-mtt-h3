@@ -22,6 +22,12 @@
 > [!NOTE]
 > 克隆仓库主分支可使用开机诊断、S4000 原生生图和 910C 自动分阶段工作流。运行需有匹配设备的推理环境和模型权重。
 
+## 项目入口
+
+- [H3 Image 原生 2K 源码](https://github.com/amethyst-cosmos/comfyui-mtt-h3-image)
+- [Hugging Face 工作流下载](https://huggingface.co/spaces/violet-amethyst/h3-accelerator-workflows)
+- [魔搭镜像归档](https://modelscope.cn/models/violetamethyst628/h3-s4000-archive/files)，包含 Animate V2 Quickstart 和 H3 Image v2，访问需仓库权限。
+
 ## AutoDL 开机教程
 
 第一次使用 AutoDL.Art 的 S4000 社区镜像，可以从 **v1 → AutoDL 创建实例**进入。选择单张 S4000 并准备 100 GB 数据盘，镜像初始化后切到无卡模式下载权重。校验完成后再切回单卡，启动 ComfyUI、试跑镜头、下载结果并关机。 [完整开机图解](docs/autodl-s4000-quickstart.md) · [复跑竖版镜头](docs/autodl-s4000-quickstart.md#已有模型时复跑竖版镜头) · [AutoDL.Art 社区镜像](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench)
