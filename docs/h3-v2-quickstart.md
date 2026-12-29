@@ -1,6 +1,8 @@
 # V2 工作台使用说明与 S4000 单卡实测
 
-本次更新只提供文字教程和实测数据。V2 镜像暂未开放。使用已发布的社区版，请按 [V1 开机图解](autodl-s4000-quickstart.md) 操作。下方命令仅适用于已经安装 V2 的环境。
+在 [AutoDL.Art 原项目](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench) 查看[版本列表](https://www.autodl.art/i/version/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench)。本教程适用于 `v2.0`（18.51 GB）。若列表中只有 `v1`，请按 [V1 开机图解](autodl-s4000-quickstart.md) 操作。V2 工作流随镜像提供，GitHub 仅同步本版教程和实测数据。
+
+首次启动前请阅读[许可与反馈](#许可与反馈)，确认适用地区、使用范围与素材授权。
 
 ## 先选生成方式
 

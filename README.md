@@ -17,12 +17,16 @@
   <a href="#冷启动发布门槛">冷启动发布门槛</a>
 </p>
 
-**[V2 工作台使用说明与 S4000 实测](docs/h3-v2-quickstart.md)** · 本次更新文档，镜像暂未开放。使用现有社区版请看 [V1 开机图解](docs/autodl-s4000-quickstart.md)。
+**[V2 工作台使用说明与 S4000 实测](docs/h3-v2-quickstart.md)** · [AutoDL.Art 镜像主页](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench) · [版本列表](https://www.autodl.art/i/version/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench) · [V1 开机图解](docs/autodl-s4000-quickstart.md)
+
+V2 已按 `v2.0` 提交至原项目。请以 AutoDL.Art 列出的可用版本为准。使用 V2 时选择 18.51 GB 的镜像，继续使用原版时选择 `v1`。V2 工作流随镜像提供，GitHub 仅同步本版教程和实测数据。
 
 - **十秒短片实验**　同一张 S4000 上，π-H3 文字生成两条平均用时 11 分 16 秒，首尾帧生成两条平均用时 12 分 28 秒。完整 Reference 多图两条平均用时 23 分 37 秒。
 - **DWD 解码对照**　同一份采样结果，原版解码 538.92 秒，D1 用时 33.17 秒。该次 243 帧的 FP16 像素逐值相同，计时只覆盖解码环节。
 
-使用模型、分发组件或展示输出前，请先核对 [MiniMax H3 社区许可](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE)中的地区和用途限制，以及所用素材的授权范围。
+使用前请查阅 [MiniMax H3 社区许可](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE)第 I、III、V 节和附件 A。社区许可不覆盖欧盟、英国、韩国和美国。地区限制涉及模型及其输出的使用、分发和展示。提供模型或集成产品的访问前，需落实接收者条款、访问保护和滥用举报机制。各衍生模型及素材另按相应许可处理。
+
+遇到滥用或侵权问题，可通过[项目反馈入口](https://github.com/amethyst-cosmos/comfyui-mtt-h3/issues)提供非敏感信息。请勿在公开讨论中上传凭证、个人信息或未授权素材。
 
 同一 S4000 镜头的历史原生对照中，**四步配置把进程耗时从 6 分 04 秒降到 4 分 03 秒，缩短约 33%**。中文工作台把关键帧、动作、台词和宽高集中到一套可编辑画布，生成后可在画布内审听模型原声。
 
