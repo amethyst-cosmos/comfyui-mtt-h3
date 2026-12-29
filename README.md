@@ -1,6 +1,6 @@
-<h1 align="center">MTT H3 有声短片工作台</h1>
+<h1 align="center">MiniMax H3 影像工作台 V2｜S4000 单卡视频创作整合包</h1>
 
-<p align="center">在摩尔线程 S4000 或昇腾 910C 上，用 MiniMax H3 从文字、参考图生成有声短片。</p>
+<p align="center">17 套模型预设 · 4 条可编辑工作流 · 从快速试镜到高精度双镜合片</p>
 
 <p align="center">
   <img alt="单张 MTT S4000 48 GB" src="https://img.shields.io/badge/GPU-MTT%20S4000%2048%20GB-334155?style=flat-square">
@@ -19,31 +19,39 @@
 
 **[V2 工作台使用说明与 S4000 实测](docs/h3-v2-quickstart.md)** · [AutoDL.Art 镜像主页](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench) · [版本列表](https://www.autodl.art/i/version/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench) · [V1 开机图解](docs/autodl-s4000-quickstart.md)
 
-V2 已按 `v2.0` 提交至原项目。请以 AutoDL.Art 列出的可用版本为准。使用 V2 时选择 18.51 GB 的镜像，继续使用原版时选择 `v1`。V2 工作流随镜像提供，GitHub 仅同步本版教程和实测数据。
+一条短片有两个镜头，只想改第二镜怎么办？在 **AutoDL.Art 的 V2 镜像**里，先保留第一条母片，再单独补拍第二镜，最后用重剪工作流合片。只换旁白时，两镜都能直接复用。
 
-- **十秒短片实验**　同一张 S4000 上，π-H3 文字生成两条平均用时 11 分 16 秒，首尾帧生成两条平均用时 12 分 28 秒。完整 Reference 多图两条平均用时 23 分 37 秒。
-- **DWD 解码对照**　同一份采样结果，原版解码 538.92 秒，D1 用时 33.17 秒。该次 243 帧的 FP16 像素逐值相同，计时只覆盖解码环节。
+| 你想先做什么 | 建议预设 | 720p · 10 秒成片实测 | 单卡费用 |
+| --- | --- | ---: | ---: |
+| 用一句话试构图和节奏 | π-H3 1.5 · 纯文字 | 11 分 16 秒 | ¥0.35 |
+| 控制开场和最后一帧 | π-H3 1.5 · 首尾帧 | 12 分 28 秒 | ¥0.39 |
+| 从一张参考图细调人物与环境 | Singularity V2 完整版 · 单图 | 23 分 37 秒 | ¥0.73 |
+| 保留原片机位和动作，换一个角色 | Remake Swap Q8 · 两段合计 | 37 分 10 秒 | ¥1.15 |
+
+按实测单价 1.86 元/小时折算，只计算成功工作流的 GPU 时间。首次下载、等待、存储和重试另计。[查看样本、测试条件与 API 报价对照](docs/h3-v2-quickstart.md#单卡实验记录)
+
+- **双镜实测**　一次提交六张参考图，两镜与合片共执行 53 分 45 秒，整卡显存采样峰值 31.79 GiB。导出 19.27 秒、720 × 1280、30 fps 有声短片，使用独立混音。含清理、备模与单卡阶段的本次实例账单为 ¥2.17。
+- **解码实测**　同一份 243 帧采样结果，原版解码 538.92 秒，DWD 解码 33.17 秒。FP16 通道值逐一相同，计时只覆盖解码环节。
+
+V2 创作工作流随 **18.51 GB 的 v2.0 镜像**提供。GitHub 只同步该版的文字教程和实测数据。下方保留了仓库原有的 S4000 原生生图与昇腾 910C 使用说明。
 
 使用前请查阅 [MiniMax H3 社区许可](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE)第 I、III、V 节和附件 A。社区许可不覆盖欧盟、英国、韩国和美国。地区限制涉及模型及其输出的使用、分发和展示。提供模型或集成产品的访问前，需落实接收者条款、访问保护和滥用举报机制。各衍生模型及素材另按相应许可处理。
 
 遇到滥用或侵权问题，可通过[项目反馈入口](https://github.com/amethyst-cosmos/comfyui-mtt-h3/issues)提供非敏感信息。请勿在公开讨论中上传凭证、个人信息或未授权素材。
 
-同一 S4000 镜头的历史原生对照中，**四步配置把进程耗时从 6 分 04 秒降到 4 分 03 秒，缩短约 33%**。中文工作台把关键帧、动作、台词和宽高集中到一套可编辑画布，生成后可在画布内审听模型原声。
-
-> [!NOTE]
-> 克隆仓库主分支可使用开机诊断、S4000 原生生图和 910C 自动分阶段工作流。运行需有匹配设备的推理环境和模型权重。
-
 ## 项目入口
 
 - [H3 Image 原生 2K 源码](https://github.com/amethyst-cosmos/comfyui-mtt-h3-image)
-- [Hugging Face 工作流下载](https://huggingface.co/spaces/violet-amethyst/h3-accelerator-workflows)
+- [Hugging Face 早期工作流（不含本次 V2）](https://huggingface.co/spaces/violet-amethyst/h3-accelerator-workflows)
 - [魔搭镜像归档](https://modelscope.cn/models/violetamethyst628/h3-s4000-archive/files)，包含 Animate V2 Quickstart 和 H3 Image v2，访问需仓库权限。
 
 ## AutoDL 开机教程
 
-第一次使用 AutoDL.Art 的 S4000 社区镜像，可以从 **v1 → AutoDL 创建实例**进入。选择单张 S4000 并准备 100 GB 数据盘，镜像初始化后切到无卡模式下载权重。校验完成后再切回单卡，启动 ComfyUI、试跑镜头、下载结果并关机。 [完整开机图解](docs/autodl-s4000-quickstart.md) · [复跑竖版镜头](docs/autodl-s4000-quickstart.md#已有模型时复跑竖版镜头) · [AutoDL.Art 社区镜像](https://www.autodl.art/i/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench)
+**使用 V2**　先在 [AutoDL.Art 版本页](https://www.autodl.art/i/version/amethyst-cosmos/comfyui-mtt-h3/h3-s4000-audio-workbench) 查找 `v2.0`，以平台实际开放状态为准。从无卡模式进入备模管理台，按需下载。全部校验通过后关机，在同一实例开一张 S4000，进入生成工作台。实测使用 50 GB 数据盘。[从备模到下载成片](docs/h3-v2-quickstart.md)
 
-[下载《雪落之前 · 十秒视频》](docs/assets/autodl-s4000/snow-before-fall.mp4)。这段示例使用单张 S4000 生成，三镜、竖幅 448×800、24 fps，保留 H3 原生对白。
+**查阅 V1**　[原版开机图解](docs/autodl-s4000-quickstart.md) · [复跑竖版镜头](docs/autodl-s4000-quickstart.md#已有模型时复跑竖版镜头)
+
+下方介绍仓库原有的生图、视频和多设备安装路线。V2 镜像使用独立启动命令和端口，请按上方专用教程操作。
 
 ## H3 Image 生图与有声镜头
 
